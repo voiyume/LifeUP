@@ -1,9 +1,11 @@
 
-const CACHE_NAME = "lifeup-v1";
+const CACHE_NAME = "lifeup-v2";
 
 const APP_FILES = [
   "./",
-  "./manifest.json"
+  "./manifest.json",
+  "./icons/icon-192.png",
+  "./icons/icon-512.png"
 ];
 
 // Install: save the essential app files.
